@@ -1,4 +1,4 @@
-# Hi there! I'm Alexandre Demin 👋
+# Hi there! I'm Alexandr Demin 👋
 
 ### Data Scientist & Python Developer
 
