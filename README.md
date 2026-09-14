@@ -2,7 +2,7 @@
 
 ### Data Scientist & Python Developer
 
-An engineering-focused Data Scientist passionate about building clean Python code, structuring data pipelines, and implementing machine learning solutions.
+An engineering-focused Data Scientist with an MSc (with Honors) in Applied Mathematics and completed full-time Postgraduate studies. Passionate about building clean Python code, structuring data pipelines, and implementing machine learning solutions.
 
 ---
 
