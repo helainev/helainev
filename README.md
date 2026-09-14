@@ -2,7 +2,7 @@
 
 ### Data Scientist & Python Developer
 
-An engineering-focused Data Scientist passionate about building clean Python code, structuring data pipelines, and implementing machine learning solutions. 
+An engineering-focused Data Scientist passionate about building clean Python code, structuring data pipelines, and implementing machine learning solutions.
 
 ---
 
@@ -43,9 +43,9 @@ An engineering-focused Data Scientist passionate about building clean Python cod
 
 ### 📂 Featured Projects
 
-*🔧 Here you can list your best repositories after you create them. For example:*
-* **[Project Name 1](https://github.com)** — Short 1-sentence description of your best ML or Data project.
-* **[Project Name 2](https://github.com)** — Another automation / Python backend tool.
+* 🤖 **[ml-train1](https://github.com/helainev/ml-train1)** — Titanic survival prediction pipeline. Features a Scikit-Learn Decision Tree model, production-ready FastAPI (with `/predict`, `/stats`, and `/health` endpoints), and complete Docker containerization.
+* 💬 **[bot1](https://github.com/helainev/bot1)** — Intelligent Chatbot integration utilizing Ollama API. Includes custom LLM fine-tuning pipelines using LoRA techniques on dedicated datasets.
+* 🎄 **[moya-elochka](https://github.com/helainev/moya-elochka)** — Web application interface successfully developed and deployed leveraging autonomous AI-agent workflows.
 
 ---
 
@@ -53,4 +53,4 @@ An engineering-focused Data Scientist passionate about building clean Python cod
 
 Feel free to reach out for collaborations, project discussions, or job opportunities!
 
-[![Telegram](https://shields.io)](https://t.me)
+[![Telegram](https://shields.io)](https://t.me/Demin_Alexandre)
