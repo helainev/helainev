@@ -1,12 +1,12 @@
-# Hi there! I'm Alexandr Demin 👋
+# Привет! Я Александр Демин
 
-### Data Scientist & Python Developer
+### Data Scientist & Python-разработчик
 
-An engineering-focused Data Scientist with an MSc (with Honors) in Applied Mathematics and completed full-time Postgraduate studies. Passionate about building clean Python code, structuring data pipelines, and implementing machine learning solutions.
+Data Scientist и Python-разработчик с фундаментальным математическим образованием (диплом с отличием, очная аспирантура). Более 25 лет опыта в FinTech (Сбербанк), анализе данных и математическом моделировании рисков.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### Стек и инструменты
 
 <table>
   <tr>
@@ -37,20 +37,21 @@ An engineering-focused Data Scientist with an MSc (with Honors) in Applied Mathe
   </tr>
 </table>
 
-*Using modern Python packaging and workflow tooling (`uv`).*
+*Для управления зависимостями и окружениями в проектах использую `uv`.*
 
 ---
 
-### 📂 Featured Projects
+### Избранные проекты
 
-* 🤖 **[ml-train1](https://github.com/helainev/ml-train1)** — Titanic survival prediction pipeline. Features a Scikit-Learn Decision Tree model, production-ready FastAPI (with `/predict`, `/stats`, and `/health` endpoints), and complete Docker containerization.
-* 💬 **[bot1](https://github.com/helainev/bot1)** — Intelligent Chatbot integration utilizing Ollama API. Includes custom LLM fine-tuning pipelines using LoRA techniques on dedicated datasets.
-* 🎄 **[moya-elochka](https://github.com/helainev/moya-elochka)** — Web application interface successfully developed and deployed leveraging autonomous AI-agent workflows.
+* **[ParsingCbr](https://github.com)** — парсер курсов валют ЦБ РФ и инструмент краткосрочного прогнозирования. Собирает историю котировок через `BeautifulSoup`, сравнивает 5 алгоритмов (от Holt-Winters и ARIMA до линейной регрессии и случайного леса), выбирает лучшую модель по метрике MAE и формирует Excel-отчет со встроенным графиком.
+* **[ml-train1](https://github.com/helainev/ml-train1)** — ML-пайплайн для прогнозирования выживаемости пассажиров «Титаника». Включает модель дерева решений на Scikit-Learn, REST API на FastAPI (эндпоинты `/predict`, `/stats`, `/health`) и упаковку в Docker.
+* **[bot1](https://github.com/helainev/bot1)** — чат-бот на базе Ollama API с пайплайном дообучения (fine-tuning) языковых моделей методом LoRA на собственных датасетах.
+* **[moya-elochka](https://github.com/helainev/moya-elochka)** — веб-приложение, спроектированное и развернутое с применением автономных ИИ-агентов.
 
 ---
 
-### 🤝 Connect with Me
+### Контакты
 
-Feel free to reach out for collaborations, project discussions, or job opportunities!
+Открыт к предложениям о работе, совместным проектам и обсуждению задач в области анализа данных:
 
 [![Telegram](https://shields.io)](https://t.me/Demin_Alexandre)
